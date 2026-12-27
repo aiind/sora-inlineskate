@@ -1,6 +1,6 @@
 # Sora Drift
 
-An anime inline skating game that runs in the browser: **[play it here](https://somnath-07.github.io/sora-drift/)**
+An anime inline skating game that runs in the browser: **[play it here](https://aiind.github.io/sora-inlineskate/)**
 
 | key | |
 | --- | --- |
@@ -22,7 +22,8 @@ Press **Ride with friends** and send the invite link. Up to three people can rac
 
 The players' browsers talk to each other directly (WebRTC), so there is no game server in between. Directly connected players' browsers can see each other's IP address. The browsers find each other through free public services: the [PeerJS](https://peerjs.com) server, the public MQTT servers of [EMQX](https://www.emqx.com/en/mqtt/public-mqtt5-broker) and [ThingsBoard TBMQ](https://thingsboard.io/docs/mqtt-broker/installation/live-demo/), and the STUN servers of Google and Cloudflare. If a network blocks direct connections, the race goes encrypted through the MQTT servers, with a higher ping.
 
-## Credits
+## Credits copy
+## *Thanks*
 
 - 3D engine: [three.js](https://threejs.org) r170, MIT licence.
 - Skaters: bodies and skins from [MakeHuman](https://static.makehumancommunity.org) and its asset packs, CC0. Heads and hair from the CC0 sample avatars of [VRoid Studio](https://opengameart.org/content/vroid-studio-cc0-models), reworked. Clothes were made for this game.
